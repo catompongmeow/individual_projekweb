@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Useful Tools</title>
+        <!-- Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+        <!-- CSS -->
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <!-- Navigation -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+            <div class="container">
+                    <a class="navbar-brand fw-bold" href="index.html">
+                        My Portfolio
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                Home
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="personalinfo.html">
+                                Personal Information
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cv.html">
+                                CV
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="tools.html">
+                                Useful Tools
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Tools Section -->
+        <section class="container mt-5">
+
+        <h2 class="text-center mb-5">
+            Useful Web Tools
+        </h2>
+        <div class="row g-4">
+
+            <!-- Calculator -->
+            <div class="col-md-6">
+                <div class="card shadow p-3">
+                    <div class="card-header-custom">
+                        Simple Calculator
+                    </div>
+                    <div class="card-body">
+                        <input type="number" 
+                        id="num1"
+                        class="form-control mb-2"
+                        placeholder="First Number">
+                        <input type="number"
+                        id="num2"
+                        class="form-control mb-2"
+                        placeholder="Second Number">
+                        <select id="operator" class="form-control mb-3">
+
+                            <option value="+">Addition (+)</option>
+                            <option value="-">Subtraction (-)</option>
+                            <option value="*">Multiplication (*)</option>
+                            <option value="/">Division (/)</option>
+                        </select>
+
+                        <button class="btn btn-primary" onclick="calculate()">
+                            Calculate
+                        </button>
+                        <p class="mt-3" id="calcResult"></p>            
+                    </div>
+                </div>
+            </div>
+            <!-- BMI -->
+            <div class="col-md-6">
+
+                <div class="card shadow p-3">
+                    <div class="card-header-custom">
+                        BMI Checker
+                    </div>
+                    <div class="card-body">
+                        <input type="number"
+                        id="weight"
+                        class="form-control mb-2"
+                        placeholder="Weight (kg)">
+
+                        <input type="number"
+                        id="height"
+                        class="form-control mb-2"
+                        placeholder="Height (meter)">
+
+                        <button class="btn btn-primary"
+                            onclick="checkBMI()">
+                            Check BMI
+                        </button>
+
+                        <p class="mt-3" id="bmiResult"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Zakat -->
+            <div class="col-md-6">
+
+                <div class="card shadow p-3">
+
+                    <div class="card-header-custom">
+                        Zakat Calculator
+                    </div>
+
+                    <div class="card-body">
+
+                        <input type="number"
+                        id="income"
+                        class="form-control mb-2"
+                        placeholder="Annual Income (RM)">
+
+                        <button class="btn btn-primary"
+                            onclick="calculateZakat()">
+                            Calculate Zakat
+                        </button>
+                        <p class="mt-3" id="zakatResult"></p>   
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- Unit Converter -->
+            <div class="col-md-6">
+                <div class="card shadow p-3">
+                    <div class="card-header-custom">
+                        Unit Converter
+                    </div>
+                    <div class="card-body">
+                        <input type="number"
+                        id="meter"
+                        class="form-control mb-2"
+                        placeholder="Meter">
+
+                        <button class="btn btn-primary"
+                            onclick="convertUnit()">
+                            Convert to KM
+                        </button>
+                        <p class="mt-3" id="convertResult"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </section>
+
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+
+        © 2026 Mohd Aspi | DSPD1703 Web Programming
+
+    </footer>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
